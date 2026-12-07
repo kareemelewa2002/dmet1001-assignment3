@@ -1,6 +1,6 @@
 # Submission package - IP26_Assignment3.zip
 
-> **Note:** This assignment is being submitted as a **solo entry** (1 team member: Kareem Ahmed Khaled, 52-0892, tutorial 9, TA: Ramez).
+> **Note:** This assignment is being submitted as a **solo entry** (1 team member: Kareem Ahmed Khaled, tutorial 9, TA: Ramez).
 
 This README accompanies the assignment zip. Read it once before submitting.
 
